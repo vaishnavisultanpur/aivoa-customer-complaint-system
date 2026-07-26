@@ -1,0 +1,26 @@
+Subject: URGENT - Suspected foreign particulate contamination, Batch API-7734
+
+From: qualityalerts@meridianlifesciences.com
+To: quality@ourcompany.com
+Date: 2026-07-20
+
+To the Quality Assurance Department,
+
+This is an urgent complaint regarding Batch API-7734 of your Atorvastatin Calcium API
+(manufacturing grade), shipped to us on 2026-06-02, manufactured 2026-05-15, expiry
+2027-05-14.
+
+During incoming raw material testing, our lab identified visible dark particulate matter
+in 3 of 25 sampled drums, affecting an estimated 150 kg of the total consignment. Initial
+visual inspection suggests possible contamination, and we have halted use of this batch
+across all downstream formulation lines pending your investigation.
+
+Given the potential patient safety implications if this had gone undetected into finished
+dosage form, we are treating this as a critical complaint and require a formal CAPA
+response within 5 business days per our quality agreement.
+
+Customer: Meridian Life Sciences Manufacturing
+Contact: Dr. Anjali Deshmukh, Head of Quality Control
+
+Regards,
+Anjali Deshmukh

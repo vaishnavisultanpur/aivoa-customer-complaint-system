@@ -1,0 +1,30 @@
+Subject: Complaint - Discoloration in Metformin Tablets Batch MFR-2291
+
+From: procurement@stellapharma-distributors.com
+To: quality@ourcompany.com
+Date: 2026-07-18
+
+Hello Quality Team,
+
+We are writing to report a quality issue with a recent shipment received from your facility.
+
+Customer: Stella Pharma Distributors Pvt Ltd
+Product: Metformin Hydrochloride Tablets
+Strength: 500mg
+Batch/Lot Number: MFR-2291
+Manufacturing Date: 2026-02-10
+Expiry Date: 2028-01-31
+
+Upon opening several blister packs from this batch, our warehouse QA team observed
+a yellowish discoloration on approximately 40 kg of tablets compared to the reference
+standard color. The tablets otherwise appear intact with no physical damage, cracking,
+or foreign particulate matter. We have quarantined the affected stock and are awaiting
+your guidance on further action.
+
+This is the first time we have observed this issue with your products. Please advise on
+root cause and next steps at your earliest convenience, as this may affect our ability to
+distribute the remaining batch.
+
+Regards,
+Ramesh Iyer
+QA Manager, Stella Pharma Distributors
